@@ -1,1 +1,1 @@
-PLACEHOLDER
+[Bill of materials](https://github.com/lyusupov/ttgo-tmotion-ttn-tracker/wiki/Bill-of-materials)
