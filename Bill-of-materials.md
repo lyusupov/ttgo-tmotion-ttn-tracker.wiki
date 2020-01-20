@@ -16,3 +16,5 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
+2|Solar USB powerbank|1|![](https://github.com/lyusupov/ttgo-tmotion-ttn-tracker/raw/master/img/powerbank.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_sG9aMr)
+3|Bike USB Dynamo|1|![](https://github.com/lyusupov/ttgo-tmotion-ttn-tracker/raw/master/img/bike-gen.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_sEIAyR)
