@@ -2,7 +2,7 @@
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;&nbsp;&&nbsp;SoftRF<br>T-Motion&nbsp;<sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/ezmTZqhw)&nbsp;[2](https://www.aliexpress.com/item/4000571051141.html)&nbsp;[3](https://www.aliexpress.com/item/4000832674007.html)<br><!-- (http://s.click.aliexpress.com/e/mXuHXFTw) --> 
+1|LilyGO&#174;&nbsp;&&nbsp;SoftRF<br>T-Motion&nbsp;<sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/t-motion.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/ezmTZqhw)&nbsp;[2](https://www.aliexpress.com/item/4000571051141.html)&nbsp;[3](https://www.aliexpress.com/item/4000832674007.html)<br><!-- (http://s.click.aliexpress.com/e/mXuHXFTw) -->[Banggood](https://www.banggood.com/custlink/Km3EK8AZE0)<br>[Ebay](https://www.ebay.com/itm/LILYGO-SoftRF-TTGO-T-Motion-S76G-Lora-Chip-LORA-868-915-923Mhz-Antenna-GPS/114201549280)
 
 
 <sup>1</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
